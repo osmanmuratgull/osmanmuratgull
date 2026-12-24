@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Osman+%F0%9F%91%8B;Linux+%E2%80%A2+Servers+%E2%80%A2+Hosting+%E2%80%A2+Automation;Building+AI-powered+voice+%26+call+systems;E-commerce+%26+B2B+platforms+with+PHP;Cybersecurity+enthusiast+%F0%9F%94%90" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Osman+%F0%9F%91%8B;Linux+%E2%80%A2+Servers+%E2%80%A2+Hosting+%E2%80%A2+Automation;Building+AI-powered+voice+%26+call+systems;Cybersecurity+enthusiast+%F0%9F%94%90" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -65,7 +65,6 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=osmanmuratgull&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&card_width=360" height="160" />
 <img src="https://streak-stats.demolab.com?user=osmanmuratgull&theme=tokyonight&hide_border=true" height="160" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=osmanmuratgull&theme=tokyonight" width="100%" />
 
 </div>
 
