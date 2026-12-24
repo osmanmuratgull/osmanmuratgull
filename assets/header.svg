@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2027">
+        <animate attributeName="stop-color" values="#0f2027;#1a2a6c;#0f2027" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364">
+        <animate attributeName="stop-color" values="#2c5364;#0e75b6;#2c5364" dur="10s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#36bcf7"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="260"/></clipPath>
+  </defs>
+  <style>
+    .title { font: 700 62px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; opacity: 0; animation: fade 1.4s ease-out .2s forwards; }
+    .sub { font: 500 20px 'Fira Code', Consolas, 'Courier New', monospace; fill: #cfe8ff; letter-spacing: 1px; opacity: 0; animation: fade 1.4s ease-out .9s forwards; }
+    .dot { fill: #ffffff; animation: twinkle 3s ease-in-out infinite; }
+    @keyframes fade { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <circle class="dot" cx="90" cy="40" r="2"/>
+    <circle class="dot" cx="260" cy="90" r="1.5" style="animation-delay:.6s"/>
+    <circle class="dot" cx="420" cy="30" r="2" style="animation-delay:1.2s"/>
+    <circle class="dot" cx="780" cy="50" r="1.5" style="animation-delay:.3s"/>
+    <circle class="dot" cx="960" cy="100" r="2" style="animation-delay:1.8s"/>
+    <circle class="dot" cx="1110" cy="35" r="1.5" style="animation-delay:.9s"/>
+    <path fill="#ffffff" fill-opacity=".08" d="M0 200 C 200 160 400 240 600 200 C 800 160 1000 240 1200 200 C 1400 160 1600 240 1800 200 C 2000 160 2200 240 2400 200 V 260 H 0 Z">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-1200 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <path fill="#0d1117" fill-opacity=".35" d="M0 225 C 150 200 300 250 450 225 C 600 200 750 250 900 225 C 1050 200 1200 250 1350 225 C 1500 200 1650 250 1800 225 C 1950 200 2100 250 2250 225 C 2400 200 2550 250 2700 225 V 260 H 0 Z">
+      <animateTransform attributeName="transform" type="translate" values="-900 0;0 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <text class="title" x="600" y="115" text-anchor="middle" fill="url(#txt)">Osman Muratgül</text>
+    <text class="sub" x="600" y="160" text-anchor="middle">IT Specialist • Systems &amp; Infrastructure • Cybersecurity</text>
+  </g>
+</svg>

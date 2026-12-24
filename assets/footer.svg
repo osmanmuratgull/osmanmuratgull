@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2c5364"/>
+      <stop offset="50%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#0f2027"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="110"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <path fill="url(#bg)" fill-opacity=".55" d="M0 40 C 200 0 400 80 600 40 C 800 0 1000 80 1200 40 C 1400 0 1600 80 1800 40 C 2000 0 2200 80 2400 40 V 110 H 0 Z">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-1200 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <path fill="url(#bg)" d="M0 65 C 150 40 300 90 450 65 C 600 40 750 90 900 65 C 1050 40 1200 90 1350 65 C 1500 40 1650 90 1800 65 C 1950 40 2100 90 2250 65 C 2400 40 2550 90 2700 65 V 110 H 0 Z">
+      <animateTransform attributeName="transform" type="translate" values="-900 0;0 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
