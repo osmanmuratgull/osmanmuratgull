@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=osmanmuratgull&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" />
-<a href="mailto:osmanmuratgull@gmail.com"><img src="https://img.shields.io/badge/Email-osmanmuratgull@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/osmanmuratgull"><img src="https://img.shields.io/badge/LinkedIn-osmanmuratgull-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=osmanmuratgull&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="mailto:osmanmuratgull@gmail.com"><img src="https://img.shields.io/badge/Email-osmanmuratgull@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" /></a>
+<a href="https://www.linkedin.com/in/osmanmuratgull"><img src="https://img.shields.io/badge/LinkedIn-osmanmuratgull-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Contact" /></a>
 
 </div>
 
@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="140" />
+<img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="140" alt="Laptop" />
 
 - 💼 **Role:** IT Specialist / Cyber Security
 - 🖥️ **Focus:** Systems administration, server infrastructure & hosting environments
@@ -70,4 +70,4 @@
 
 </div>
 
-<img src="assets/footer.svg" width="100%" />
+<img src="assets/footer.svg" width="100%" alt="" />
