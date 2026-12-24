@@ -62,8 +62,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=osmanmuratgull&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&card_width=360" height="180" />
-<img src="https://streak-stats.demolab.com?user=osmanmuratgull&theme=tokyonight&hide_border=true" height="180" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=osmanmuratgull&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&card_width=360" height="160" />
+<img src="https://streak-stats.demolab.com?user=osmanmuratgull&theme=tokyonight&hide_border=true" height="160" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=osmanmuratgull&theme=tokyonight" width="100%" />
 
