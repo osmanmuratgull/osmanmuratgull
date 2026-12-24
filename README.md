@@ -2,12 +2,6 @@
 
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Osman+%F0%9F%91%8B;Linux+%E2%80%A2+Servers+%E2%80%A2+Hosting+%E2%80%A2+Automation;Building+AI-powered+voice+%26+call+systems;Cybersecurity+enthusiast+%F0%9F%94%90" alt="Typing SVG" />
-</a>
-
-<br/>
-
 <img src="https://komarev.com/ghpvc/?username=osmanmuratgull&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" />
 <a href="mailto:osmanmuratgull@gmail.com"><img src="https://img.shields.io/badge/Email-osmanmuratgull@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/osmanmuratgull"><img src="https://img.shields.io/badge/LinkedIn-osmanmuratgull-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -72,7 +66,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=8B949E&center=true&vCenter=true&width=600&lines=Building+reliable+systems+%C2%B7+Automating+the+repetitive+%C2%B7+Learning+every+day" />
+**Building reliable systems · Automating the repetitive · Learning every day**
 
 </div>
 
