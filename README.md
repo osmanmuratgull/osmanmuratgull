@@ -11,6 +11,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=osmanmuratgull&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" />
 <a href="mailto:osmanmuratgull@gmail.com"><img src="https://img.shields.io/badge/Email-osmanmuratgull@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/osmanmuratgull"><img src="https://img.shields.io/badge/LinkedIn-osmanmuratgull-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Location-Ankara,%20TR-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white" />
 
 </div>
