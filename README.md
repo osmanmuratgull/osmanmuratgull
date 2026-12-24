@@ -1,5 +1,4 @@
-<!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Osman%20Muratg%C3%BCl&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=IT%20Specialist%20%E2%80%A2%20Systems%20%26%20Infrastructure%20%E2%80%A2%20Cybersecurity&descAlignY=58&descSize=18" width="100%" />
+<img src="assets/header.svg" width="100%" alt="Osman Muratgül" />
 
 <div align="center">
 
@@ -33,49 +32,6 @@
 
 ---
 
-## 🚀 Featured Work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📞 AI Dialer Panel
-Mass auto-dial campaigns over **FreePBX / Asterisk**, DTMF IVR surveys and an **AI voice agent** that talks to people in real time (STT → LLM → TTS), with live stats and reporting.
-
-`PHP` `Python` `Asterisk AMI` `Deepgram` `ElevenLabs` `MySQL`
-
-</td>
-<td width="50%" valign="top">
-
-### 🛒 Revimar E-Commerce & B2B
-Auto spare parts store with vehicle-based part search, dealer groups & special pricing, **Garanti 3D Secure POS**, admin panel, GA4 and Google Merchant feed.
-
-`PHP` `MySQL` `JavaScript` `Payment Gateway` `SEO`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔧 Auto Repair Service Tracker
-Installable **PWA** for a repair shop: customers, vehicles, work orders, payments, receipts & QR labels, with **license plate OCR** from the camera.
-
-`PHP` `JavaScript` `PWA` `Tesseract OCR` `MySQL`
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ Diesel Parts B4B Panel
-Searches a supplier's dealer catalog, pulls prices & images, applies watermarks and exports products to an e-commerce site through an **XML feed**.
-
-`PHP` `cURL` `XML` `GD` `Automation`
-
-</td>
-</tr>
-</table>
-
----
-
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -104,19 +60,6 @@ Searches a supplier's dealer catalog, pulls prices & images, applies watermarks 
 
 ---
 
-## 🔐 Open Source Security Tools
-
-<div align="center">
-
-<a href="https://github.com/osmanmuratgull/Fast_Web_Port_Scan"><img src="https://github-readme-stats.vercel.app/api/pin/?username=osmanmuratgull&repo=Fast_Web_Port_Scan&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/osmanmuratgull/Python-ile-Kriptografi-Algoritmalari"><img src="https://github-readme-stats.vercel.app/api/pin/?username=osmanmuratgull&repo=Python-ile-Kriptografi-Algoritmalari&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/osmanmuratgull/Telegram-Bot-ile-RSS-Besleme-Takibi"><img src="https://github-readme-stats.vercel.app/api/pin/?username=osmanmuratgull&repo=Telegram-Bot-ile-RSS-Besleme-Takibi&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/osmanmuratgull/RFID_Bilgisayar_Acma"><img src="https://github-readme-stats.vercel.app/api/pin/?username=osmanmuratgull&repo=RFID_Bilgisayar_Acma&theme=tokyonight&hide_border=true" /></a>
-
-</div>
-
----
-
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -138,4 +81,4 @@ Searches a supplier's dealer catalog, pulls prices & images, applies watermarks 
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" />
