@@ -17,7 +17,6 @@
 - 💼 **Role:** IT Specialist / Cyber Security
 - 🖥️ **Focus:** Systems administration, server infrastructure & hosting environments
 - 📞 **Telephony:** FreePBX / Asterisk dialers, IVR & AI voice agents
-- 🛒 **Web:** E-commerce, B2B dealer portals and business management apps
 - 🔐 **Interests:** Cybersecurity, DevOps & AI-powered tools
 - 🚀 **Currently:** Infrastructure reliability and automation
 
